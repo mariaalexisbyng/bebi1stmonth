@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Music Test</title>
+<link rel="stylesheet" href="design.css">
+<button class="music-btn" onclick="playMusic()">🎵</button>
+  <style>
+    .music-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+
+      padding: 10px 15px;
+      border-radius: 20px;
+      border: none;
+
+      background: #ffb6c1;
+      color: #5a3e4d;
+      font-size: 14px;
+
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .music-btn:hover {
+      transform: scale(1.05);
+      background: #ff8fab;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🎵 BUTTON -->
+  <button class="music-btn" onclick="playMusic()">Play Music</button>
+
+  <!-- 🎧 AUDIO -->
+  <audio id="bg-music" loop>
+    <source src="SS1.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ⚙️ SCRIPT -->
+  <script>
+    function playMusic() {
+      document.getElementById("bg-music").play();
+    }
+  </script>
+<p><i>I HOPEEEEEE YOU'LL LIKE THIS PAGE!!!!! THIS IS HARD AND I REALLY DON'T KNOW HOW TO FIX THIS PA HUHU!!
+                    LOVEEEEEE YAAAAAAAAAAAAAAAAAAAAH!
+</i></p>
+</body>
+</html>
